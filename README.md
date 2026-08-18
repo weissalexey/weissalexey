@@ -15,6 +15,10 @@ Independent automation project focused on small n8n workflow fixes, API integrat
 - **n8n Workflow Fix & API Integration** — clearly scoped workflow/API help.
   https://weissalexey.github.io/aw-n8n-workflow-help/
 
+GitHub repositories:
+- https://github.com/weissalexey/aw-n8n-workflow-help
+- https://github.com/weissalexey/aw-transport-request-intake-demo
+
 Initial scoping / request:
 https://github.com/weissalexey/aw-n8n-workflow-help/issues/new/choose
 
